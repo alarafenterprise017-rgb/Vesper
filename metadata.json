@@ -1,0 +1,6 @@
+{
+  "name": "Vesper",
+  "description": "A modern, responsive messaging platform combining Discord-style servers and channels with instant direct and group messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
